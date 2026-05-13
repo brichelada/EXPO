@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ExpoTécnica Digital 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>ExpoTécnica Digital 2026</h1>
+  <p>Control de proyectos estudiantiles</p>
+</header>
+
+<nav>
+  <input type="text" id="buscar" placeholder="Buscar proyecto...">
+
+  <select id="filtro">
+    <option value="todos">Todas las categorías</option>
+    <option value="tecnologia">Tecnología</option>
+    <option value="ciencia">Ciencia</option>
+    <option value="software">Software</option>
+    <option value="robotica">Robótica</option>
+  </select>
+</nav>
+
+<main>
+
+  <!-- FORMULARIO -->
+  <section class="formulario">
+    <h2>Registrar proyecto</h2>
+
+    <input id="nombre" placeholder="Nombre del proyecto">
+    <input id="integrantes" placeholder="Integrantes">
+    <input id="especialidad" placeholder="Especialidad">
+    <input id="categoria" placeholder="Categoría">
+    <textarea id="descripcion" placeholder="Descripción"></textarea>
+    <input id="estado" placeholder="Estado del proyecto">
+    <input id="puntaje" type="number" placeholder="Puntaje (0-100)">
+
+    <button onclick="agregarProyecto()">Agregar proyecto</button>
+  </section>
+
+  <!-- ESTADÍSTICAS -->
+  <section class="stats">
+    <div>Total: <span id="total">0</span></div>
+    <div>Promedio: <span id="promedio">0</span></div>
+  </section>
+
+  <!-- TABLA -->
+  <section>
+    <table>
+      <thead>
+        <tr>
+          <th>Proyecto</th>
+          <th>Especialidad</th>
+          <th>Categoría</th>
+          <th>Puntaje</th>
+          <th>Estado</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="tabla"></tbody>
+    </table>
+  </section>
+
+</main>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="cerrarModal()">&times;</span>
+    <div id="detalle"></div>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 ExpoTécnica Digital</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
